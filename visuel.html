@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Visuel du jour — Empire Faby Traiteur</title>
+<link rel="icon" type="image/png" href="logo-empire-faby.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Poppins:wght@400;500&display=swap">
+<style>
+  :root{ --bg:#FFF0F5; --ink:#141414; --soft:#5E5560; --accent:#D41F5E; --line:#F2D3DE; }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:'Poppins',system-ui,sans-serif;padding:16px;}
+  .wrap{max-width:560px;margin:0 auto;display:flex;flex-direction:column;gap:14px;}
+  h1{font-family:'Oswald',sans-serif;text-transform:uppercase;font-size:26px;margin:4px 0 0;}
+  p{margin:0;color:var(--soft);font-size:14.5px;line-height:1.5;}
+  canvas{width:100%;height:auto;border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,0.12);background:#fff;}
+  .btns{display:flex;flex-direction:column;gap:10px;}
+  button{font-family:'Oswald',sans-serif;font-size:17px;letter-spacing:0.06em;text-transform:uppercase;padding:14px;border-radius:999px;border:2px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer;}
+  button.primary{background:var(--accent);border-color:var(--accent);color:#fff;}
+  textarea{width:100%;min-height:200px;border:1px solid var(--line);border-radius:12px;padding:12px;font:inherit;font-size:14px;background:#fff;}
+  #status{font-size:13.5px;}
+  .err{color:#B0154C;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Visuel du jour</h1>
+  <p id="status">Chargement des plats du jour…</p>
+  <canvas id="cv" width="1080" height="1350" aria-label="Visuel des plats du jour"></canvas>
+  <div class="btns">
+    <button class="primary" id="shareBtn" type="button">Partager (Facebook, WhatsApp…)</button>
+    <button id="saveBtn" type="button">Enregistrer l'image</button>
+  </div>
+  <p><b>Texte à coller avec l'image :</b></p>
+  <textarea id="caption" readonly></textarea>
+  <button id="copyBtn" type="button">Copier le texte</button>
+</div>
+
+<script>
+(function(){
+  var SHEET = "https://docs.google.com/spreadsheets/d/1ofeg2ljp5OOW0k3dFnsRmH-R7SGwOiHUxZW8JW9BFLU/gviz/tq?tqx=out:csv&sheet=Carte";
+  var W = 1080, H = 1350;
+  var cv = document.getElementById('cv'), ctx = cv.getContext('2d');
+  var statusEl = document.getElementById('status');
+  var dishes = [];
+
+  // Citation du jour : même liste et même choix que sur le site (une par jour, en boucle).
+  var QUOTES = [
+    { text:"Mangez et buvez, et ne commettez pas d'excès.", source:"Coran, sourate Al-A'râf (7:31)" },
+    { text:"La nourriture de deux suffit pour trois, et la nourriture de trois suffit pour quatre.", source:"Hadith rapporté par Al-Bukhârî et Muslim" },
+    { text:"Nourrissez celui qui a faim, visitez le malade et libérez le captif.", source:"Hadith rapporté par Al-Bukhârî" },
+    { text:"Que celui qui croit en Allah et au Jour dernier honore son invité.", source:"Hadith rapporté par Al-Bukhârî et Muslim" },
+    { text:"Dites « Bismillah », mangez de la main droite et mangez de ce qui est devant vous.", source:"Hadith rapporté par Al-Bukhârî et Muslim" },
+    { text:"Ô vous qui croyez ! Mangez des bonnes choses que Nous vous avons attribuées, et remerciez Allah.", source:"Coran, sourate Al-Baqara (2:172)" },
+    { text:"Allah est satisfait de Son serviteur qui mange une bouchée et L'en remercie.", source:"Hadith rapporté par Muslim" },
+    { text:"Répandez le salam, nourrissez les gens, et vous entrerez au Paradis en paix.", source:"Hadith rapporté par At-Tirmidhî" },
+    { text:"Le meilleur d'entre vous est celui qui nourrit les autres.", source:"Hadith rapporté par Ahmad" },
+    { text:"Le fils d'Adam ne remplit pas de récipient pire que son ventre ; quelques bouchées lui suffisent.", source:"Hadith rapporté par At-Tirmidhî" }
+  ];
+  var QUOTE = (function(){
+    var now = new Date();
+    var day = Math.floor((now - new Date(now.getFullYear(), 0, 0)) / 86400000);
+    return QUOTES[day % QUOTES.length];
+  })();
+
+  function wrapLines(text, maxW){
+    var words = text.split(' '), lines = [], line = '';
+    words.forEach(function(w){ var t = line ? line + ' ' + w : w; if(ctx.measureText(t).width > maxW && line){ lines.push(line); line = w; } else { line = t; } });
+    lines.push(line);
+    return lines;
+  }
+
+  // Encadré doré de la citation, centré entre les plats et le pied de l'image.
+  function drawQuote(y, h){
+    ctx.fillStyle = '#FFF7E8'; roundRect(60, y, 960, h, 28); ctx.fill();
+    ctx.strokeStyle = '#E9C987'; ctx.lineWidth = 3; roundRect(60, y, 960, h, 28); ctx.stroke();
+    ctx.fillStyle = '#D9A441'; ctx.font = 'bold 90px Georgia'; ctx.textBaseline = 'top'; ctx.fillText('“', 84, y - 4);
+    var size = 32, lines;
+    do { ctx.font = 'italic ' + size + 'px Georgia'; lines = wrapLines(QUOTE.text, 820); size -= 2; } while(lines.length > 3 && size > 22);
+    ctx.fillStyle = '#141414'; ctx.textAlign = 'center';
+    var lh = size + 12, total = lines.length * lh + 36, ty = y + (h - total) / 2;
+    lines.forEach(function(l, i){ ctx.fillText(l, W / 2 + 20, ty + i * lh); });
+    ctx.fillStyle = '#8A6A2E'; ctx.font = '500 24px Poppins';
+    ctx.fillText('— ' + QUOTE.source, W / 2 + 20, ty + lines.length * lh + 6);
+    ctx.textAlign = 'left';
+  }
+
+  function parseCsv(text){
+    var rows = [], row = [], cell = '', q = false;
+    for(var i = 0; i < text.length; i++){
+      var ch = text[i];
+      if(q){ if(ch === '"' && text[i+1] === '"'){ cell += '"'; i++; } else if(ch === '"'){ q = false; } else { cell += ch; } }
+      else if(ch === '"'){ q = true; }
+      else if(ch === ','){ row.push(cell); cell = ''; }
+      else if(ch === '\n'){ row.push(cell); rows.push(row); row = []; cell = ''; }
+      else if(ch !== '\r'){ cell += ch; }
+    }
+    if(cell || row.length){ row.push(cell); rows.push(row); }
+    return rows;
+  }
+  function fcfa(n){ return n > 0 ? Number(n).toLocaleString('fr-FR').replace(/ | /g, ' ') + ' F' : ''; }
+  function dateLabel(){
+    var s = new Intl.DateTimeFormat('fr-FR', { weekday:'long', day:'numeric', month:'long' }).format(new Date());
+    return s.charAt(0).toUpperCase() + s.slice(1);
+  }
+  function loadImg(src){
+    return new Promise(function(res){ var im = new Image(); im.onload = function(){ res(im); }; im.onerror = function(){ res(null); }; im.src = src; });
+  }
+  function roundRect(x, y, w, h, r){
+    ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath();
+  }
+  function gradBar(x, y, w, h){
+    var g = ctx.createLinearGradient(x, 0, x + w, 0);
+    g.addColorStop(0, '#3A4BA8'); g.addColorStop(0.33, '#7B3B9E'); g.addColorStop(0.66, '#D6197A'); g.addColorStop(1, '#EFA020');
+    ctx.fillStyle = g; ctx.fillRect(x, y, w, h);
+  }
+  function cover(im, x, y, w, h){
+    var s = Math.max(w / im.width, h / im.height), dw = im.width * s, dh = im.height * s;
+    ctx.drawImage(im, x + (w - dw) / 2, y + (h - dh) / 2, dw, dh);
+  }
+  // Réduit la police jusqu'à ce que le texte tienne dans la largeur (2 lignes max).
+  function fitText(text, x, y, maxW, size, weight){
+    var words = text.split(' '), lines;
+    do {
+      ctx.font = weight + ' ' + size + 'px Oswald';
+      lines = []; var line = '';
+      words.forEach(function(w){ var t = line ? line + ' ' + w : w; if(ctx.measureText(t).width > maxW && line){ lines.push(line); line = w; } else { line = t; } });
+      lines.push(line); size -= 2;
+    } while((lines.length > 2 || lines.some(function(l){ return ctx.measureText(l).width > maxW; })) && size > 24);
+    lines.forEach(function(l, i){ ctx.fillText(l, x, y + i * (size + 8)); });
+    return lines.length * (size + 8);
+  }
+
+  async function draw(){
+    var logo = await loadImg('logo-empire-faby.png');
+    ctx.fillStyle = '#FFF0F5'; ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = '#0A0A0B'; ctx.fillRect(0, 0, W, 300);
+    gradBar(0, 300, W, 8);
+    if(logo){ ctx.save(); ctx.beginPath(); ctx.arc(160, 150, 100, 0, Math.PI * 2); ctx.clip(); ctx.drawImage(logo, 60, 50, 200, 200); ctx.restore(); }
+    ctx.fillStyle = '#fff'; ctx.font = '700 92px Oswald'; ctx.textBaseline = 'top';
+    ctx.fillText('PLATS DU JOUR', 300, 62);
+    ctx.fillStyle = '#FFC36B'; ctx.font = '500 44px Poppins'; ctx.fillText(dateLabel(), 304, 182);
+
+    var list = dishes.slice(0, 4), n = Math.max(list.length, 1);
+    var top = 340, bottom = 960, gap = 22, cardH = Math.floor((bottom - top - gap * (n - 1)) / n);
+    var pw = Math.min(Math.round(cardH * 1.25), 420);
+    for(var i = 0; i < list.length; i++){
+      var d = list[i], y = top + i * (cardH + gap);
+      ctx.fillStyle = '#fff'; roundRect(60, y, 960, cardH, 36); ctx.fill();
+      ctx.save(); roundRect(60, y, pw, cardH, 36); ctx.clip();
+      var im = d.photo ? await loadImg('photos/' + d.photo + '.jpg') : null;
+      if(im){ cover(im, 60, y, pw, cardH); }
+      else { ctx.fillStyle = '#0A0A0B'; ctx.fillRect(60, y, pw, cardH); if(logo){ var ls = cardH * 0.7; ctx.drawImage(logo, 60 + (pw - ls) / 2, y + (cardH - ls) / 2, ls, ls); } }
+      ctx.restore();
+      var tx = 60 + pw + 30, tw = 960 - pw - 60;
+      ctx.fillStyle = '#141414';
+      var used = fitText(d.name.toUpperCase(), tx, y + cardH * 0.18, tw, 54, '700');
+      if(d.price){ ctx.fillStyle = '#D41F5E'; ctx.font = '700 50px Oswald'; ctx.fillText(fcfa(d.price), tx, y + cardH * 0.18 + used + 10); }
+    }
+    if(!list.length){
+      ctx.fillStyle = '#5E5560'; ctx.font = '500 40px Poppins'; ctx.textAlign = 'center';
+      ctx.fillText('Aucun plat du jour coché', W / 2, 700); ctx.textAlign = 'left';
+    }
+    drawQuote(985, 160);
+    gradBar(340, 1162, 400, 6);
+    ctx.textAlign = 'center'; ctx.fillStyle = '#141414'; ctx.font = '700 58px Oswald';
+    ctx.fillText('Commandez sur empirefaby.com', W / 2, 1180);
+    ctx.fillStyle = '#5E5560'; ctx.font = '500 34px Poppins'; ctx.fillText('WhatsApp +221 77 662 63 63', W / 2, 1254);
+    ctx.font = '400 30px Poppins'; ctx.fillText('Livraison partout à Dakar dès 13h', W / 2, 1298);
+    ctx.textAlign = 'left';
+  }
+
+  function caption(){
+    var s = new Intl.DateTimeFormat('fr-FR', { weekday:'long', day:'numeric', month:'long' }).format(new Date());
+    return '🍲 Plats du jour – ' + s.charAt(0).toUpperCase() + s.slice(1) + '\n' +
+      dishes.map(function(d){ return '✅ ' + d.name + (d.price ? ' – ' + fcfa(d.price) : ''); }).join('\n') +
+      '\n\n🤲 « ' + QUOTE.text + ' »\n— ' + QUOTE.source +
+      '\n\n🛵 Livraison partout à Dakar dès 13h\n👉 Commandez ici : https://empirefaby.com\n📲 WhatsApp : +221 77 662 63 63';
+  }
+
+  function fileName(){ var d = new Date(); return 'plats-du-jour-' + d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0') + '.jpg'; }
+  function toBlob(){ return new Promise(function(res){ cv.toBlob(res, 'image/jpeg', 0.9); }); }
+
+  document.getElementById('saveBtn').addEventListener('click', async function(){
+    var blob = await toBlob(), a = document.createElement('a');
+    a.href = URL.createObjectURL(blob); a.download = fileName(); document.body.appendChild(a); a.click(); a.remove();
+  });
+  document.getElementById('shareBtn').addEventListener('click', async function(){
+    var blob = await toBlob(), file = new File([blob], fileName(), { type:'image/jpeg' });
+    if(navigator.canShare && navigator.canShare({ files:[file] })){
+      try { await navigator.share({ files:[file], text: caption() }); } catch(e){ /* partage annulé */ }
+    } else {
+      statusEl.textContent = "Le partage direct n'est pas disponible ici : utilisez « Enregistrer l'image ».";
+    }
+  });
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var ta = document.getElementById('caption');
+    (navigator.clipboard ? navigator.clipboard.writeText(ta.value) : Promise.reject()).then(function(){
+      document.getElementById('copyBtn').textContent = 'Texte copié ✓';
+    }).catch(function(){ ta.select(); document.execCommand('copy'); });
+  });
+
+  (async function(){
+    try{
+      await Promise.all([document.fonts.load('700 50px Oswald'), document.fonts.load('500 30px Poppins'), document.fonts.load('400 30px Poppins')]);
+    }catch(e){}
+    try{
+      var r = await fetch(SHEET + '&t=' + Date.now(), { cache:'no-store' });
+      if(!r.ok){ throw new Error(r.status); }
+      dishes = parseCsv(await r.text()).slice(1)
+        .filter(function(row){ return String(row[0] || '').trim() && /^(true|vrai|oui|x|1)$/i.test(String(row[4] || '').trim()); })
+        .map(function(row){
+          var photo = String(row[3] || '').trim().toLowerCase();
+          return { name:String(row[0]).trim(), price:Math.round(Number(String(row[2] || '').replace(/[^\d]/g, ''))), photo:/^p\d{2,3}$/.test(photo) ? photo : '' };
+        });
+      statusEl.textContent = dishes.length
+        ? dishes.length + ' plat(s) du jour. Partagez l\'image ou enregistrez-la.' + (dishes.length > 4 ? ' (Seuls les 4 premiers tiennent sur l\'image.)' : '')
+        : "Aucun plat du jour n'est coché dans le tableau.";
+    }catch(e){
+      statusEl.textContent = "Impossible de lire le tableau des plats du jour. Vérifiez la connexion et rechargez la page.";
+      statusEl.className = 'err';
+    }
+    await draw();
+    document.getElementById('caption').value = caption();
+  })();
+})();
+</script>
+</body>
+</html>

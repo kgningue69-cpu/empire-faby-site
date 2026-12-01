@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://empirefaby.com/sitemap.xml

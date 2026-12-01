@@ -1,0 +1,1044 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Empire Faby Traiteur — Plats faits maison livrés à Dakar</title>
+<meta name="description" content="Empire Faby Traiteur : tiébou dieune, yassa, mafé, paella et plus, faits maison et livrés partout à Dakar dès 13h. Commandez sur WhatsApp.">
+<meta name="theme-color" content="#D41F5E">
+<link rel="icon" type="image/png" href="logo-empire-faby.png">
+<link rel="apple-touch-icon" href="logo-empire-faby.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Empire Faby Traiteur — Commandez en ligne">
+<meta property="og:description" content="Tiébou, yassa, domoda, paella, grillades… faits maison et livrés partout à Dakar dès 13h. Choisissez vos plats et commandez en 1 minute.">
+<meta property="og:url" content="https://empirefaby.com/">
+<meta property="og:image" content="https://empirefaby.com/photos/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Empire Faby Traiteur — Commandez vos plats en ligne, livraison partout à Dakar">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://empirefaby.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FoodEstablishment",
+  "name": "Empire Faby Traiteur",
+  "url": "https://empirefaby.com/",
+  "logo": "https://empirefaby.com/logo-empire-faby.png",
+  "image": "https://empirefaby.com/photos/p18.jpg",
+  "telephone": "+221776626363",
+  "servesCuisine": ["Sénégalaise", "Africaine", "Occidentale"],
+  "priceRange": "3000-5500 FCFA",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Dieupeul, près de la Clinique Croix Bleue",
+    "addressLocality": "Dakar",
+    "addressCountry": "SN"
+  },
+  "areaServed": { "@type": "City", "name": "Dakar" }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Poppins:wght@400;500&display=swap">
+<style>
+  :root{
+    --bg:#FFF0F5;
+    --bg-2:#FCE1EA;
+    --ink:#141414;
+    --ink-soft:#5E5560;
+    --accent:#D41F5E;
+    --accent-dark:#B0154C;
+    --accent-soft:#F9D0DE;
+    --line:#F2D3DE;
+    --grad:linear-gradient(90deg,#3A4BA8 0%,#7B3B9E 30%,#D6197A 58%,#EA3C5C 78%,#EFA020 100%);
+    --shadow:0 6px 20px rgba(20,20,20,0.08);
+    --radius:14px;
+    --title:'Oswald','Arial Narrow',sans-serif;
+    --body:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    color-scheme: light;
+  }
+
+  *{box-sizing:border-box;}
+  html{background:var(--bg);scroll-padding-top:130px;}
+  body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;-webkit-font-smoothing:antialiased;margin:0;}
+  h1,h2,h3{font-family:var(--title);font-weight:700;text-transform:uppercase;letter-spacing:0.01em;text-wrap:balance;margin:0;line-height:1.05;}
+  p{margin:0;color:var(--ink-soft);line-height:1.6;}
+  a{color:inherit;}
+  img{max-width:100%;}
+  [hidden]{display:none!important;}
+  .wrap{max-width:1180px;margin-inline:auto;padding-inline:16px;}
+  .eyebrow{font-family:var(--title);font-size:13px;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:var(--accent);}
+  .grad-bar{height:4px;width:80px;background:var(--grad);border-radius:2px;}
+
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding:13px 24px;border-radius:999px;border:2px solid transparent;cursor:pointer;
+    font-family:var(--title);font-weight:500;font-size:15px;letter-spacing:0.08em;text-transform:uppercase;
+    text-decoration:none;white-space:nowrap;transition:transform .12s ease, background .15s ease;
+  }
+  .btn:active{transform:scale(0.97);}
+  .btn-primary{background:var(--accent);color:#fff;}
+  .btn-primary:hover{background:var(--accent-dark);}
+  .btn-white{background:#fff;color:var(--ink);}
+  .btn-white:hover{background:#f1f1f1;}
+  .btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:50;background:var(--bg);box-shadow:0 1px 0 var(--line);}
+  .header-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:10px;}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0;}
+  .brand-logo{width:48px;height:48px;border-radius:50%;flex-shrink:0;display:block;}
+  .brand-text{font-family:var(--title);font-weight:700;font-size:19px;letter-spacing:0.04em;text-transform:uppercase;line-height:1.05;}
+  .brand-text small{display:block;font-family:var(--body);font-weight:400;font-size:11px;letter-spacing:0.02em;text-transform:none;color:var(--ink-soft);}
+  nav{display:flex;gap:26px;}
+  nav a{text-decoration:none;font-family:var(--title);font-size:15px;letter-spacing:0.1em;text-transform:uppercase;color:var(--ink);}
+  nav a:hover{color:var(--accent);}
+  @media (max-width:820px){ nav{display:none;} }
+  @media (max-width:420px){ .brand-text{font-size:16px;} .brand-logo{width:42px;height:42px;} .header-row .btn{padding:10px 14px;font-size:13px;} }
+
+  /* Category tabs */
+  .cat-bar{background:var(--bg);border-top:1px solid var(--line);}
+  .cat-tabs{display:flex;gap:8px;overflow-x:auto;padding-block:10px;scrollbar-width:none;}
+  .cat-tabs::-webkit-scrollbar{display:none;}
+  .cat-tabs a{
+    flex-shrink:0;text-decoration:none;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:#fff;
+    font-family:var(--title);font-size:14px;letter-spacing:0.06em;text-transform:uppercase;color:var(--ink);
+  }
+  .cat-tabs a:hover, .cat-tabs a.active{background:var(--ink);border-color:var(--ink);color:#fff;}
+  /* Galerie et Contact dans la barre : seulement sur téléphone, où le menu du haut est masqué. */
+  .cat-tabs a.tab-extra{display:none;background:var(--accent-soft);border-color:var(--accent-soft);color:var(--accent-dark);}
+  @media (max-width:820px){ .cat-tabs a.tab-extra{display:inline-block;} }
+
+  /* Hero banner */
+  .hero{padding-top:18px;}
+  .banner{
+    position:relative;border-radius:22px;overflow:hidden;min-height:440px;
+    display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:24px;
+    background:url('photos/p18.jpg') center/cover #222;
+  }
+  /* Vidéo pub dans la bannière (ordinateur). */
+  .banner-video{
+    position:relative;align-self:center;margin:28px 36px 28px 0;width:min(290px,28vw);aspect-ratio:9/16;
+    border-radius:18px;overflow:hidden;background:#000;border:3px solid rgba(255,255,255,0.85);box-shadow:0 20px 50px rgba(0,0,0,0.5);
+  }
+  .banner-video video{width:100%;height:100%;object-fit:cover;display:block;}
+  @media (max-width:820px){ .banner{grid-template-columns:1fr;} .banner-video{display:none;} }
+
+  /* Photo de Faby dans la bannière. */
+  .faby-badge{display:flex;align-items:center;gap:12px;margin-bottom:14px;}
+  .faby-badge img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 6px 16px rgba(0,0,0,0.35);}
+  .faby-badge span{font-size:15px;color:rgba(255,255,255,0.9);}
+  .faby-badge b{color:#FFC36B;}
+
+  /* Bulle vidéo (téléphone) : reste visible en bas de l'écran ; on la touche pour l'agrandir. */
+  .video-bubble{
+    position:fixed;right:12px;bottom:96px;z-index:60;width:92px;aspect-ratio:9/16;border-radius:16px;overflow:hidden;
+    background:#000;border:3px solid #fff;box-shadow:0 10px 26px rgba(0,0,0,0.35);cursor:pointer;transition:all .25s ease;
+  }
+  .video-bubble video{width:100%;height:100%;object-fit:cover;display:block;}
+  .video-bubble .vb-close{
+    position:absolute;top:4px;right:4px;width:26px;height:26px;border-radius:50%;border:none;cursor:pointer;
+    background:rgba(0,0,0,0.6);color:#fff;font-size:16px;line-height:26px;padding:0;
+  }
+  .video-bubble.big{right:50%;bottom:50%;transform:translate(50%,50%);width:min(82vw,380px);border-radius:20px;}
+  .video-backdrop{position:fixed;inset:0;z-index:59;background:rgba(0,0,0,0.6);}
+  @media (min-width:821px){ .video-bubble, .video-backdrop{display:none!important;} }
+  .banner::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,0.78) 0%,rgba(0,0,0,0.45) 55%,rgba(0,0,0,0.05) 100%);}
+  .banner-content{position:relative;padding:40px;max-width:620px;color:#fff;}
+  .banner-content .eyebrow{color:#FFC36B;}
+  .banner h1{font-size:clamp(38px,6vw,68px);margin-top:12px;color:#fff;}
+  .banner p{color:rgba(255,255,255,0.86);font-size:16.5px;margin-top:14px;max-width:44ch;}
+  .banner .grad-bar{margin-top:18px;}
+  .banner-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px;}
+  @media (max-width:640px){
+    .banner{min-height:480px;border-radius:16px;}
+    .banner::before{background:linear-gradient(0deg,rgba(0,0,0,0.85) 0%,rgba(0,0,0,0.35) 65%,rgba(0,0,0,0.1) 100%);}
+    .banner-content{padding:24px;}
+  }
+
+  .perks{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px;}
+  @media (max-width:700px){ .perks{grid-template-columns:1fr;} }
+  .perk{display:flex;align-items:center;gap:12px;background:var(--bg-2);border-radius:var(--radius);padding:14px 16px;}
+  .perk-ico{width:40px;height:40px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;}
+  .perk b{display:block;font-family:var(--title);font-size:15px;font-weight:500;text-transform:uppercase;letter-spacing:0.04em;}
+  .perk span{font-size:13px;color:var(--ink-soft);}
+
+  /* Sections */
+  section{padding-block:52px;}
+  .section-head{display:flex;flex-direction:column;gap:10px;margin-bottom:26px;}
+  .section-head h2{font-size:clamp(28px,4vw,42px);}
+  .section-head.center{align-items:center;text-align:center;}
+  .alt{background:var(--bg-2);}
+
+  /* Menu */
+  .menu-note{font-size:13.5px;color:var(--ink-soft);background:var(--bg-2);border-radius:10px;padding:10px 14px;margin-bottom:18px;}
+  .cat-section{padding-top:30px;}
+  /* Citation du jour (touche spirituelle des plats du jour). */
+  .quote{margin:0 0 18px;padding:14px 18px 14px 50px;position:relative;background:linear-gradient(135deg,#FFF7E8,#FDECF2);border-radius:12px;border:1px solid #F5D9A8;}
+  .quote::before{content:"“";position:absolute;left:14px;top:-2px;font-family:Georgia,serif;font-size:52px;line-height:1;color:#D9A441;}
+  .quote blockquote{margin:0;font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:16px;line-height:1.5;color:var(--ink);}
+  .quote figcaption{margin-top:6px;font-size:12.5px;color:#8A6A2E;font-weight:500;}
+  .today-block{margin-top:16px;padding:20px;background:#fff;border-radius:var(--radius);border:2px solid var(--accent);box-shadow:var(--shadow);}
+  @media (max-width:560px){ .today-block{padding:14px;} }
+  /* Promo du jour (texte en colonne « Promo du jour » du tableau) : bandeau + pastille sur chaque plat du jour. */
+  .promo-banner{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin:0 0 18px;padding:12px 16px;border-radius:14px;background:#D41F5E;color:#fff;font-family:var(--title);font-size:20px;letter-spacing:0.04em;text-transform:uppercase;text-align:center;box-shadow:0 8px 20px rgba(212,31,94,0.3);}
+  .promo-banner b{background:#fff;color:#D41F5E;border-radius:999px;padding:3px 12px;font-size:15px;letter-spacing:0.08em;}
+  .promo-tag{position:absolute;top:10px;left:10px;background:#D41F5E;color:#fff;font-family:var(--title);font-size:13px;letter-spacing:0.08em;text-transform:uppercase;padding:5px 11px;border-radius:999px;box-shadow:0 4px 10px rgba(0,0,0,0.25);}
+  /* Décembre : ambiance de Noël (fond des plats du jour, bonnet sur le logo). */
+  .brand-logo-wrap{position:relative;flex-shrink:0;display:block;}
+  .brand-hat{display:none;}
+  body.noel .brand-hat{display:block;position:absolute;left:-2px;top:-9px;width:36px;transform:rotate(-24deg);pointer-events:none;}
+  body.noel .today-block{background:linear-gradient(rgba(10,10,11,0.5),rgba(10,10,11,0.5)),url("noel-fond.jpg") center/cover;border-color:#D9A441;}
+  body.noel .today-block .cat-title{color:#fff;}
+  body.noel .today-block .cat-title::after{background:rgba(255,255,255,0.35);}
+  body.noel .today-block .menu-note{background:rgba(255,255,255,0.92);color:var(--ink);}
+  .cat-title{display:flex;align-items:center;gap:14px;margin-bottom:16px;font-size:26px;}
+  .cat-title::after{content:"";flex:1;height:2px;background:var(--line);}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px;}
+  @media (max-width:560px){ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;} }
+  .card{
+    background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);
+    overflow:hidden;display:flex;flex-direction:column;transition:transform .15s ease, box-shadow .15s ease;
+  }
+  .card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(20,20,20,0.12);}
+  .card.in-cart{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent), var(--shadow);}
+  .card-photo{aspect-ratio:4/3;background-color:var(--bg-2);overflow:hidden;position:relative;}
+  .card-photo > img.card-img{width:100%;height:100%;object-fit:cover;display:block;}
+  .card-photo.empty{display:flex;align-items:center;justify-content:center;background:var(--bg-2);}
+  .card-photo.empty img{width:46%;opacity:0.9;border-radius:50%;}
+  .card-body{padding:14px 14px 16px;display:flex;flex-direction:column;gap:6px;flex:1;}
+  .card-name{font-family:var(--title);font-size:18px;font-weight:500;letter-spacing:0.02em;line-height:1.15;}
+  .card-price{font-family:var(--title);font-size:20px;font-weight:700;color:var(--ink);}
+  .card-action{margin-top:auto;padding-top:8px;}
+  .add-btn{
+    width:100%;padding:11px 12px;border-radius:999px;border:none;cursor:pointer;
+    background:var(--accent);color:#fff;font-family:var(--title);font-size:15px;letter-spacing:0.08em;text-transform:uppercase;
+  }
+  .add-btn:hover{background:var(--accent-dark);}
+  .stepper{display:flex;align-items:center;justify-content:space-between;border:2px solid var(--accent);border-radius:999px;overflow:hidden;}
+  .stepper button{width:44px;height:40px;border:none;background:transparent;color:var(--accent);font-size:22px;cursor:pointer;font-family:var(--body);}
+  .stepper button:hover{background:var(--accent-soft);}
+  .stepper span{font-family:var(--title);font-size:19px;font-weight:700;}
+  @media (max-width:560px){
+    .card-name{font-size:15.5px;}
+    .card-price{font-size:17px;}
+    .card-body{padding:10px 10px 12px;}
+    .add-btn{font-size:13.5px;padding:10px;}
+    .stepper button{width:36px;height:36px;}
+  }
+
+  /* Steps */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+  @media (max-width:760px){ .steps{grid-template-columns:1fr;} }
+  .step{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:24px;display:flex;flex-direction:column;gap:8px;}
+  .step-num{width:44px;height:44px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--title);font-size:20px;font-weight:700;}
+  .step h3{font-size:20px;margin-top:6px;}
+  .step p{font-size:14.5px;}
+
+  /* Astuces & cours */
+  .tips{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:34px;}
+  @media (max-width:820px){ .tips{grid-template-columns:1fr;} }
+  .tip{background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:18px 18px 20px;display:flex;gap:14px;}
+  .tip-ico{width:38px;height:38px;border-radius:50%;background:var(--accent-soft);color:var(--accent-dark);display:flex;align-items:center;justify-content:center;font-family:var(--title);font-weight:700;font-size:17px;flex-shrink:0;}
+  .tip b{display:block;font-family:var(--title);font-weight:500;font-size:16px;text-transform:uppercase;letter-spacing:0.03em;margin-bottom:4px;}
+  .tip p{font-size:14px;}
+  .courses-title{font-size:24px;margin-bottom:14px;display:flex;align-items:center;gap:14px;}
+  .courses-title::after{content:"";flex:1;height:2px;background:var(--line);}
+  .courses{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;}
+  .course{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column;}
+  .course-photo{aspect-ratio:16/9;background-size:cover;background-position:center;position:relative;}
+  .course-badge{position:absolute;top:10px;left:10px;background:var(--ink);color:#fff;font-family:var(--title);font-size:12px;letter-spacing:0.1em;text-transform:uppercase;padding:5px 10px;border-radius:999px;}
+  .course-body{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1;}
+  .course-body h3{font-size:20px;}
+  .course-body p{font-size:14px;}
+  .course-meta{display:flex;flex-wrap:wrap;gap:6px;}
+  .course-meta span{font-size:12.5px;background:var(--bg-2);border-radius:999px;padding:4px 10px;color:var(--ink-soft);}
+  .course-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:8px;}
+  .course-price{font-family:var(--title);font-size:22px;font-weight:700;}
+  .course-foot .btn{padding:10px 16px;font-size:13px;}
+  .pay-note{margin-top:18px;font-size:13.5px;color:var(--ink-soft);background:#fff;border-radius:10px;padding:12px 16px;border:1px dashed var(--line);}
+
+  /* Gallery */
+  .masonry{columns:4 220px;column-gap:12px;}
+  .masonry > img, .masonry > video{display:block;width:100%;margin-bottom:12px;break-inside:avoid;border-radius:12px;background:var(--bg-2);}
+  .gallery-filters{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:18px;}
+  .gallery-filters button{
+    padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:#fff;cursor:pointer;
+    font-family:var(--title);font-size:14px;letter-spacing:0.06em;text-transform:uppercase;color:var(--ink);
+  }
+  .gallery-filters button.active{background:var(--ink);border-color:var(--ink);color:#fff;}
+  .swipe-hint{display:none;font-size:12.5px;color:var(--ink-soft);margin:-8px 0 10px;}
+
+  /* Téléphone : rangées qu'on fait défiler du doigt, pour une page moins longue. */
+  @media (max-width:640px){
+    #catalogSections .grid, #plateauxList, .masonry{
+      display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;
+      margin-inline:-16px;padding:2px 16px 12px;scrollbar-width:none;columns:auto;
+    }
+    #catalogSections .grid::-webkit-scrollbar, #plateauxList::-webkit-scrollbar, .masonry::-webkit-scrollbar{display:none;}
+    #catalogSections .grid > .card{flex:0 0 44%;scroll-snap-align:start;}
+    #plateauxList > .course{flex:0 0 78%;scroll-snap-align:start;}
+    .masonry > img{flex:0 0 70%;width:70%;height:240px;object-fit:cover;margin:0;scroll-snap-align:start;}
+    .swipe-hint{display:block;}
+    .gallery-filters{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin-inline:-16px;padding:0 16px 4px;scrollbar-width:none;}
+    .gallery-filters button{flex-shrink:0;}
+  }
+
+  /* About */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;}
+  @media (max-width:820px){ .about-grid{grid-template-columns:1fr;} }
+  .about-copy p + p{margin-top:12px;}
+  .chip-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;}
+  .tag{font-family:var(--title);font-size:13px;letter-spacing:0.08em;text-transform:uppercase;padding:7px 14px;border-radius:999px;background:var(--accent-soft);color:var(--accent-dark);}
+  .about-photos{display:grid;grid-template-columns:1.2fr 0.8fr;grid-template-rows:1fr 1fr;gap:12px;aspect-ratio:5/4;}
+  .about-photos div{border-radius:var(--radius);background-size:cover;background-position:center;}
+  .about-photos div:first-child{grid-row:span 2;}
+
+  /* Contact */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+  @media (max-width:760px){ .contact-grid{grid-template-columns:1fr;} }
+  .info-card{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:26px;}
+  .info-row{display:flex;flex-direction:column;gap:2px;padding-block:12px;border-bottom:1px solid var(--line);}
+  .info-row:first-child{padding-top:0;}
+  .info-label{font-family:var(--title);font-size:13px;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent);}
+  .info-value{font-size:16px;font-weight:500;color:var(--ink);}
+  .info-value.example{font-weight:400;color:var(--ink-soft);font-style:italic;}
+  .map-card{
+    border-radius:var(--radius);min-height:300px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:28px;
+    background:linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.55)),url('photos/mini/p19.jpg') center/cover;color:#fff;
+  }
+  .map-card h3{font-size:30px;color:#fff;}
+  .map-card p{color:rgba(255,255,255,0.85);}
+
+  /* Cart bar */
+  .cart-bar{position:sticky;bottom:0;z-index:50;padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));display:flex;justify-content:center;pointer-events:none;}
+  .cart-inner{
+    pointer-events:auto;display:flex;align-items:center;gap:14px;width:min(560px,100%);
+    background:var(--ink);color:#fff;border-radius:999px;padding:8px 8px 8px 20px;box-shadow:0 14px 34px rgba(0,0,0,0.3);
+  }
+  .cart-info{flex:1;display:flex;flex-direction:column;line-height:1.2;}
+  .cart-info b{font-family:var(--title);font-size:18px;letter-spacing:0.02em;}
+  .cart-info span{font-size:12.5px;color:rgba(255,255,255,0.7);}
+
+  /* Footer */
+  footer{background:#111;color:#ddd;padding-block:36px 44px;}
+  .foot-row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;align-items:center;font-size:13px;}
+  .foot-brand{display:flex;align-items:center;gap:12px;}
+  .foot-brand img{width:44px;height:44px;border-radius:50%;display:block;box-shadow:0 0 0 1px rgba(255,255,255,0.2);}
+  .foot-bar{height:3px;background:var(--grad);margin-bottom:28px;}
+  .foot-wa{color:#fff;text-decoration:none;font-weight:500;}
+  /* Paiement mobile : QR codes Wave et Orange Money. */
+  .pay-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;}
+  .pay-card{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);padding:20px;display:flex;flex-direction:column;align-items:center;gap:8px;width:min(300px,100%);}
+  .pay-card img{width:100%;max-width:260px;height:auto;aspect-ratio:1;object-fit:contain;border-radius:10px;background:#fff;}
+  .pay-card b{font-family:var(--title);font-size:22px;text-transform:uppercase;letter-spacing:0.04em;}
+  .pay-num{font-size:15px;color:var(--ink-soft);font-variant-numeric:tabular-nums;}
+  #payWave b{color:#1DC4FF;} #payOm b{color:#FF7900;}
+  .btn-fb{background:#1877F2;color:#fff;}
+  .btn-fb:hover{background:#0F63D0;}
+  .foot-links{display:flex;gap:18px;flex-wrap:wrap;align-items:center;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-row">
+    <a class="brand" href="#">
+      <span class="brand-logo-wrap">
+        <img class="brand-logo" src="logo-empire-faby.png" alt="Logo Empire Faby Traiteur" width="48" height="48">
+        <img class="brand-hat" src="bonnet-noel.png" alt="" width="44" height="45">
+      </span>
+      <span class="brand-text">Empire Faby<small>Traiteur · Livraison à Dakar</small></span>
+    </a>
+    <nav>
+      <a href="#menu">Menu</a>
+      <a href="#plateaux">Plateaux</a>
+      <a href="#astuces">Cours</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#apropos">À propos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-primary" id="headerWa" href="#" target="_blank" rel="noopener">Commander</a>
+  </div>
+  <div class="cat-bar">
+    <div class="wrap cat-tabs" id="catTabs"></div>
+  </div>
+</header>
+
+<main>
+  <div class="hero wrap">
+    <div class="banner">
+      <div class="banner-content">
+        <div class="faby-badge" id="fabyBadge" hidden>
+          <img id="fabyPhoto" alt="Faby, la cheffe d'Empire Faby Traiteur" width="64" height="64">
+          <span>Cuisiné par <b>Faby</b>, votre cheffe</span>
+        </div>
+        <p class="eyebrow">Empire Faby Traiteur</p>
+        <h1>Le goût d'ici, servi avec style</h1>
+        <div class="grad-bar" aria-hidden="true"></div>
+        <p>Plats africains et occidentaux faits maison, chaque jour. Ajoutez vos plats au panier, envoyez la commande sur WhatsApp, on vous livre partout à Dakar.</p>
+        <div class="banner-cta">
+          <a class="btn btn-primary" href="#menu">Voir le menu</a>
+          <a class="btn btn-white" id="heroWa" href="#" target="_blank" rel="noopener">Commander sur WhatsApp</a>
+        </div>
+      </div>
+      <div class="banner-video">
+        <video id="heroVideo" muted loop playsinline autoplay preload="metadata" poster="video/pub-vertical.jpg" aria-label="Vidéo de présentation Empire Faby Traiteur"></video>
+      </div>
+    </div>
+    <div class="cat-section today-block" id="cat-jour" hidden>
+      <h3 class="cat-title"><span id="todayIco">🍲</span> Plats du jour</h3>
+      <div class="promo-banner" id="promoBanner" hidden></div>
+      <p class="menu-note">Aujourd'hui, <span id="todayDate"></span> : les plats préparés par Faby.</p>
+      <figure class="quote" id="dailyQuote">
+        <blockquote id="quoteText"></blockquote>
+        <figcaption id="quoteSource"></figcaption>
+      </figure>
+      <div class="grid" id="todayList"></div>
+    </div>
+    <div class="perks">
+      <div class="perk"><span class="perk-ico">🍲</span><div><b>Fait maison</b><span>Cuisiné chaque jour</span></div></div>
+      <div class="perk"><span class="perk-ico">🛵</span><div><b>Livraison partout à Dakar</b><span>Dès 1 000 F · à partir de 13h</span></div></div>
+      <div class="perk"><span class="perk-ico">🎉</span><div><b>Événements</b><span>Grandes commandes et plateaux</span></div></div>
+    </div>
+  </div>
+
+  <section id="menu" class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Notre carte</p>
+      <h2>Que voulez-vous manger aujourd'hui ?</h2>
+    </div>
+
+    <div id="catalogSections"></div>
+  </section>
+
+  <section id="plateaux" class="wrap">
+    <div class="section-head center">
+      <p class="eyebrow">Réceptions & événements</p>
+      <h2>Plateaux salés</h2>
+      <div class="grad-bar" aria-hidden="true"></div>
+      <p style="max-width:56ch;">Baptêmes, mariages, réunions, anniversaires : Faby prépare vos plateaux sur mesure, selon le nombre d'invités.</p>
+    </div>
+    <p class="swipe-hint">Faites glisser pour voir tous les plateaux →</p>
+    <div class="courses" id="plateauxList"></div>
+    <p class="pay-note">Commande sur WhatsApp au moins 48 h à l'avance : indiquez le nombre de personnes et la date, Faby vous envoie le prix.</p>
+  </section>
+
+  <section id="commander" class="alt">
+    <div class="wrap">
+      <div class="section-head center">
+        <p class="eyebrow">Comment ça marche</p>
+        <h2>Commander en 3 étapes</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="step-num">1</span>
+          <h3>Ajoutez vos plats</h3>
+          <p>Appuyez sur « Ajouter », puis réglez la quantité avec − et +.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">2</span>
+          <h3>Envoyez sur WhatsApp</h3>
+          <p>Votre commande s'ouvre déjà rédigée dans WhatsApp, avec le total — ajoutez votre adresse et envoyez.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">3</span>
+          <h3>Confirmez et faites-vous livrer</h3>
+          <p>Faby confirme le total et l'heure de livraison. On livre partout à Dakar dès 13h (à partir de 1 000 F).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="astuces" class="wrap">
+    <div class="section-head center">
+      <p class="eyebrow">Astuces & cours</p>
+      <h2>Cuisinez comme Faby</h2>
+      <div class="grad-bar" aria-hidden="true"></div>
+      <p style="max-width:56ch;">Quelques astuces offertes, et des cours pour apprendre les recettes de Faby, pas à pas.</p>
+    </div>
+
+    <div class="tips" id="tipsList"></div>
+
+    <h3 class="courses-title">Les cours de Faby</h3>
+    <div class="courses" id="coursesList"></div>
+    <p class="pay-note">Réservation sur WhatsApp : Faby vous confirme la date et le lieu. Paiement par Wave ou Orange Money à la réservation.</p>
+  </section>
+
+  <section id="galerie" class="wrap">
+    <div class="section-head center">
+      <p class="eyebrow">Galerie</p>
+      <h2>Nos réalisations</h2>
+      <div class="grad-bar" aria-hidden="true"></div>
+    </div>
+    <div class="gallery-filters" id="galleryFilters" role="group" aria-label="Filtrer la galerie"></div>
+    <p class="swipe-hint">Faites glisser pour voir toutes les photos →</p>
+    <div class="masonry" id="galleryGrid"></div>
+  </section>
+
+  <section id="apropos" class="alt">
+    <div class="wrap about-grid">
+      <div class="about-copy">
+        <div class="section-head" style="margin-bottom:18px;">
+          <p class="eyebrow">À propos</p>
+          <h2>L'histoire de Faby</h2>
+          <div class="grad-bar" aria-hidden="true"></div>
+        </div>
+        <p>Depuis Dieupeul, Empire Faby Traiteur cuisine chaque jour un large choix de plats africains et occidentaux — tiébou dieune, yassa, mafé, paella et bien d'autres — et les livre partout à Dakar.</p>
+        <p>Une cuisine généreuse et faite maison, pensée pour être commandée simplement, directement sur WhatsApp.</p>
+        <div class="chip-row">
+          <span class="tag">Plats du jour</span>
+          <span class="tag">Événements</span>
+          <span class="tag">Livraison partout à Dakar</span>
+        </div>
+      </div>
+      <div class="about-photos" aria-hidden="true">
+        <div style="background-image:url('photos/mini/p19.jpg')"></div>
+        <div style="background-image:url('photos/mini/p05.jpg')"></div>
+        <div style="background-image:url('photos/mini/p10.jpg')"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="paiement" class="wrap" hidden>
+    <div class="section-head center">
+      <p class="eyebrow">Paiement</p>
+      <h2>Payez avec Wave ou Orange Money</h2>
+      <div class="grad-bar" aria-hidden="true"></div>
+      <p style="max-width:56ch;">Scannez le QR code avec votre application, puis envoyez la capture du paiement sur WhatsApp avec votre commande.</p>
+    </div>
+    <div class="pay-grid">
+      <div class="pay-card" id="payWave" hidden>
+        <img id="payWaveImg" alt="QR code Wave d'Empire Faby Traiteur" width="260" height="260">
+        <b>Wave</b>
+        <span class="pay-num" id="payWaveNum"></span>
+      </div>
+      <div class="pay-card" id="payOm" hidden>
+        <img id="payOmImg" alt="QR code Orange Money d'Empire Faby Traiteur" width="260" height="260">
+        <b>Orange Money</b>
+        <span class="pay-num" id="payOmNum"></span>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Contact</p>
+      <h2>Nous écrire</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="info-card">
+        <div class="info-row">
+          <p class="info-label">WhatsApp / Téléphone</p>
+          <p class="info-value">+221 77 662 63 63</p>
+        </div>
+        <div class="info-row">
+          <p class="info-label">Livraison</p>
+          <p class="info-value">Partout à Dakar, à partir de 1 000 F — livreurs disponibles dès 13h</p>
+        </div>
+        <div class="info-row" style="border-bottom:none;">
+          <p class="info-label">Cuisine</p>
+          <p class="info-value">Dieupeul, près de la Clinique Croix Bleue, Dakar</p>
+        </div>
+        <a class="btn btn-primary" id="contactWa" href="#" target="_blank" rel="noopener" style="margin-top:10px;width:100%;">Écrire sur WhatsApp</a>
+        <a class="btn btn-fb fb-link" href="#" target="_blank" rel="noopener" style="margin-top:10px;width:100%;" hidden>Suivre Faby sur Facebook</a>
+      </div>
+      <div class="map-card">
+        <p class="eyebrow" style="color:#FFC36B;">Livraison</p>
+        <h3>Partout à Dakar</h3>
+        <p>Dès 13h, à partir de 1 000 F.</p>
+        <a class="btn btn-white" id="mapWa" href="#" target="_blank" rel="noopener">Commander maintenant</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="foot-bar"></div>
+  <div class="wrap">
+    <div class="foot-row">
+      <span class="foot-brand">
+        <img src="logo-empire-faby.png" alt="" width="44" height="44">
+        <span>© <span id="year"></span> Empire Faby Traiteur — empirefaby.com</span>
+      </span>
+      <span class="foot-links">
+        <a class="foot-wa fb-link" href="#" target="_blank" rel="noopener" hidden>Facebook</a>
+        <a class="foot-wa" href="https://wa.me/221776626363" target="_blank" rel="noopener">WhatsApp : +221 77 662 63 63</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<div class="video-backdrop" id="videoBackdrop" hidden></div>
+<div class="video-bubble" id="videoBubble" hidden role="button" tabindex="0" aria-label="Agrandir la vidéo de présentation">
+  <video id="bubbleVideo" muted loop playsinline autoplay preload="metadata" poster="video/pub-vertical.jpg"></video>
+  <button type="button" class="vb-close" id="bubbleClose" aria-label="Masquer la vidéo">×</button>
+</div>
+
+<div class="cart-bar" id="cartBar" hidden>
+  <div class="cart-inner">
+    <div class="cart-info">
+      <b id="cartTotal">0 F</b>
+      <span id="cartCount">0 plat</span>
+    </div>
+    <a class="btn btn-primary" id="cartWa" href="#" target="_blank" rel="noopener">Commander</a>
+  </div>
+</div>
+
+<script>
+(function(){
+  var PHONE = "221776626363";
+
+  /* ============================================================
+     CARTE — à modifier ici pour changer les plats, prix et photos.
+     cat : "riz" | "sauces" | "couscous" | "grillades"
+     img : chemin de la photo (dossier photos/), ou "" pour le logo.
+     ============================================================ */
+  var CATALOG = [
+    // Carte validée avec Faby dans l'atelier « Carte Empire Faby » (13/11/2026).
+    { name:"Tiébou dieune diaga",           cat:"riz",       price:3000, img:"photos/p57.jpg" },
+    { name:"Tiébou yapp",                   cat:"riz",       price:3000, img:"photos/p35.jpg" },
+    { name:"Tiébou dieune bou wekh",        cat:"riz",       price:3000, img:"photos/p18.jpg" },
+    { name:"Fouty",                         cat:"riz",       price:3000, img:"photos/p26.jpg" },
+    { name:"Paella à la sénégalaise",       cat:"riz",       price:5500, img:"photos/p16.jpg" },
+    { name:"Dakhine viande",                cat:"riz",       price:3000, img:"photos/p29.jpg" },
+    { name:"Tiébou kong vitaminé",          cat:"riz",       price:3000, img:"photos/p24.jpg" },
+    { name:"Mbaxal Ndar",                   cat:"riz",       price:3000, img:"photos/p38.jpg" },
+    { name:"Mbaxal fruits de mer",          cat:"riz",       price:3000, img:"photos/p39.jpg" },
+    { name:"Mbaxal Saloum",                 cat:"riz",       price:3000, img:"photos/p07.jpg" },
+    { name:"Mbaxalou seud tiir",            cat:"riz",       price:3000, img:"photos/p40.jpg" },
+    { name:"Paella diola daurade",          cat:"riz",       price:3500, img:"photos/p41.jpg" },
+    { name:"Dakhine laobé",                 cat:"riz",       price:3000, img:"photos/p42.jpg" },
+    { name:"Yassa daurade",                 cat:"sauces",    price:3000, img:"photos/p43.jpg" },
+    { name:"Thiep yapp, ngenté & taw",      cat:"riz",       price:3000, img:"photos/p08.jpg" },
+    { name:"Domoda viande",                 cat:"sauces",    price:3000, img:"photos/p25.jpg" },
+    { name:"Yassa guinar Marrakech",        cat:"sauces",    price:3000, img:"photos/p28.jpg" },
+    { name:"Yassa poulet créole",           cat:"sauces",    price:3500, img:"photos/p28.jpg" },
+    { name:"Yassa dieune",                  cat:"sauces",    price:3000, img:"" },
+    { name:"Soupe kandia de la mer",        cat:"sauces",    price:3000, img:"photos/p33.jpg" },
+    { name:"Soupe kandia de la terre",      cat:"sauces",    price:3500, img:"photos/p33.jpg" },
+    { name:"Mborokhe viande",               cat:"sauces",    price:3000, img:"photos/p27.jpg" },
+    { name:"Domoda boulettes daurade",      cat:"sauces",    price:3000, img:"photos/p11.jpg" },
+    { name:"Paella Baol",                   cat:"sauces",    price:3000, img:"photos/p12.jpg" },
+    { name:"Paella diola",                  cat:"sauces",    price:3000, img:"photos/p23.jpg" },
+    { name:"Poisson braisé, brochettes & calamars", cat:"sauces", price:6000, img:"photos/p05.jpg" },
+    { name:"Thiéré",                        cat:"couscous",  price:3000, img:"photos/p21.jpg" },
+    { name:"Thiéré mboum",                  cat:"couscous",  price:3000, img:"photos/p44.jpg" },
+    { name:"Thiéré tamkharit",              cat:"couscous",  price:3000, img:"photos/p21.jpg" },
+    { name:"Tiébou yapp royal",             cat:"riz",       price:3000, img:"photos/p58.jpg" },
+    { name:"Ngourbane viande",              cat:"sauces",    price:3000, img:"photos/p45.jpg" },
+    { name:"Mbaxal seud fruits de mer",     cat:"riz",       price:3500, img:"photos/p39.jpg" },
+    { name:"Yassa veau fiesta",             cat:"sauces",    price:3500, img:"photos/p46.jpg" },
+    { name:"Vermicelle guinar",             cat:"couscous",  price:3000, img:"photos/p09.jpg" },
+    { name:"Couscous ou vermicelles",       cat:"couscous",  price:3000, img:"" },
+    { name:"Poulet braisé, atiéké & alloco",cat:"grillades", price:4000, img:"photos/p49.jpg" },
+    { name:"Poulet braisé couscous",        cat:"grillades", price:3000, img:"photos/p14.jpg" },
+    { name:"Poulet braisé vermicelles",     cat:"grillades", price:3000, img:"photos/p48.jpg" },
+    { name:"Mafé viande",                   cat:"sauces",    price:3000, img:"photos/p53.jpg" },
+    { name:"Tiébou kong yass vitaminé",     cat:"riz",       price:3500, img:"photos/p52.jpg" },
+    { name:"Salés spring rolls (10 pcs)",   cat:"sauces",    price:5000, img:"photos/p51.jpg" },
+    { name:"Mix grill (veau, poulet, saucisse)", cat:"grillades", price:5000, img:"photos/p55.jpg" },
+    { name:"Thiéré bassi",                  cat:"couscous",  price:3000, img:"photos/p54.jpg" },
+    { name:"Salés spring rolls (12 pcs)",   cat:"sauces",    price:5000, img:"photos/p59.jpg" },
+    { name:"Salade gourmande (poulet, champignons, crème)", cat:"sauces", price:4000, img:"photos/p61.jpg" },
+    { name:"C'est bon",                     cat:"sauces",    price:3500, img:"photos/p50.jpg" },
+    { name:"Poisson braisé, atiéké & alloco",cat:"grillades",price:6000, img:"photos/p17.jpg" },
+    { name:"Poisson ou poulet braisé",      cat:"grillades", price:6000, img:"photos/p14.jpg" }
+  ];
+
+  // Carte et plats du jour : lus dans la feuille « Carte » du Google Sheets « Plats du jour – Empire Faby »
+  // (partagé en lecture par lien). Colonnes : Plat | Catégorie | Prix | Photo (ex. p03) | Plat du jour (case).
+  // La carte ci-dessus ne sert que si le tableau est injoignable.
+  var SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/1ofeg2ljp5OOW0k3dFnsRmH-R7SGwOiHUxZW8JW9BFLU/gviz/tq?tqx=out:csv&sheet=Carte";
+  var TODAY = [];
+  // Promo du jour : 1re cellule sous l'en-tête « Promo du jour » du tableau (vide = pas de promo).
+  var PROMO = "";
+  // En décembre : ambiance de Noël.
+  if(new Date().getMonth() === 11){ document.body.classList.add('noel'); }
+
+  // Afficher la rubrique « Astuces & cours » (à passer à true quand Faby a validé les cours).
+  var SHOW_COURSES = false;
+
+  // Photo de Faby (ex. "photos/faby.jpg") et lien de sa page Facebook. Vide = non affiché.
+  var FABY_PHOTO = "";
+  var FACEBOOK_URL = "https://www.facebook.com/faby.traiteur";
+
+  // QR codes de paiement (images dans le dossier paiement/) et numéros. Vide = non affiché.
+  var PAY_WAVE = { qr:"", number:"" };
+  var PAY_OM   = { qr:"", number:"" };
+
+  // Plateaux salés : sur devis, commandés sur WhatsApp. img = "" affiche le logo.
+  var PLATEAUX = [
+    { title:"Plateau cocktail", text:"Pastels, fatayas, nems, accras et mini-brochettes : idéal pour les baptêmes, réunions et cérémonies.", img:"photos/p30.jpg" },
+    { title:"Plateau grillades", text:"Brochettes de viande, poulet et poisson braisés, avec crudités et sauces maison.", img:"photos/p05.jpg" },
+    { title:"Plateau fruits de mer", text:"Gambas, calamars, crabe et poisson grillés, servis avec les sauces de Faby.", img:"photos/p23.jpg" }
+  ];
+
+  // Citation du jour, affichée avec les plats du jour (une par jour, en boucle).
+  var QUOTES = [
+    { text:"Mangez et buvez, et ne commettez pas d'excès.", source:"Coran, sourate Al-A'râf (7:31)" },
+    { text:"La nourriture de deux suffit pour trois, et la nourriture de trois suffit pour quatre.", source:"Hadith rapporté par Al-Bukhârî et Muslim" },
+    { text:"Nourrissez celui qui a faim, visitez le malade et libérez le captif.", source:"Hadith rapporté par Al-Bukhârî" },
+    { text:"Que celui qui croit en Allah et au Jour dernier honore son invité.", source:"Hadith rapporté par Al-Bukhârî et Muslim" },
+    { text:"Dites « Bismillah », mangez de la main droite et mangez de ce qui est devant vous.", source:"Hadith rapporté par Al-Bukhârî et Muslim" },
+    { text:"Ô vous qui croyez ! Mangez des bonnes choses que Nous vous avons attribuées, et remerciez Allah.", source:"Coran, sourate Al-Baqara (2:172)" },
+    { text:"Allah est satisfait de Son serviteur qui mange une bouchée et L'en remercie.", source:"Hadith rapporté par Muslim" },
+    { text:"Répandez le salam, nourrissez les gens, et vous entrerez au Paradis en paix.", source:"Hadith rapporté par At-Tirmidhî" },
+    { text:"Le meilleur d'entre vous est celui qui nourrit les autres.", source:"Hadith rapporté par Ahmad" },
+    { text:"Le fils d'Adam ne remplit pas de récipient pire que son ventre ; quelques bouchées lui suffisent.", source:"Hadith rapporté par At-Tirmidhî" }
+  ];
+
+  var CATEGORIES = [
+    { id:"riz", label:"Riz & tiébou" },
+    { id:"sauces", label:"Sauces & plats mijotés" },
+    { id:"couscous", label:"Couscous & vermicelles" },
+    { id:"grillades", label:"Grillades" }
+  ];
+
+  var GALLERY = [
+    "p18.jpg","p05.jpg","p16.jpg","p10.jpg","p07.jpg","p20.jpg","p19.jpg",
+    "p08.jpg","p02.jpg","p13.jpg","p06.jpg","p17.jpg","p03.jpg","p12.jpg",
+    "p09.jpg","p14.jpg","p04.jpg","p11.jpg","p15.jpg","p21.jpg",
+    "p22.jpg","p23.jpg","p24.jpg","p25.jpg","p26.jpg","p27.jpg","p28.jpg","p29.jpg",
+    "p30.jpg","p31.jpg","p33.jpg","p34.jpg","p35.jpg","p36.jpg","p37.jpg","p38.jpg","p39.jpg","p40.jpg","p41.jpg","p42.jpg","p43.jpg"
+  ];
+
+  /* ============================================================
+     ASTUCES gratuites et COURS payants — à modifier ici.
+     ============================================================ */
+  var TIPS = [
+    { title:"Le riz du tiébou", text:"Lavez bien le riz brisé et faites-le cuire à la vapeur du bouillon avant de le plonger dans la sauce : il reste ferme et prend tout le goût." },
+    { title:"La marinade du yassa", text:"Faites mariner le poulet la veille avec citron, moutarde et beaucoup d'oignons : la viande est plus tendre et la sauce plus parfumée." },
+    { title:"Le guedj", text:"Rincez le poisson séché (guedj) à l'eau tiède avant de l'ajouter : il garde son goût sans trop saler le plat." }
+  ];
+
+  var COURSES = [
+    { title:"Masterclass Tiébou dieune", text:"Le plat national, de la farce rof au riz parfait : tous les secrets de Faby.", format:"En présentiel", duration:"3 h", price:"15 000 F", img:"photos/p03.jpg", badge:"Le plus demandé" },
+    { title:"Les sauces de Faby", text:"Mafé, yassa et domoda : trois sauces incontournables en un seul cours.", format:"En présentiel", duration:"3 h", price:"20 000 F", img:"photos/p25.jpg", badge:"" },
+    { title:"Cours en vidéo", text:"Une recette filmée pas à pas, à regarder chez vous quand vous voulez, envoyée sur WhatsApp.", format:"Vidéo", duration:"À votre rythme", price:"5 000 F", img:"photos/p28.jpg", badge:"" },
+    { title:"Cours privé à domicile", text:"Faby vient chez vous pour un cours sur mesure, seul, en famille ou entre amis.", format:"À domicile", duration:"Sur mesure", price:"Sur devis", img:"photos/p16.jpg", badge:"" }
+  ];
+
+  var cart = {}; // nom du plat -> quantité
+
+  function fcfa(n){ return Number(n).toLocaleString('fr-FR') + " F"; }
+  // Version légère (480 px) d'une photo, pour les cartes et la galerie.
+  function mini(src){ return String(src).replace(/^photos\//, 'photos/mini/'); }
+  // Comparaison souple des noms (majuscules, accents, espaces) : Faby tape les noms à la main dans le tableau.
+  function norm(s){ return String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/\s+/g,' ').trim(); }
+  function indexOfName(n){ var k = norm(n); for(var i=0;i<CATALOG.length;i++){ if(norm(CATALOG[i].name)===k){ return i; } } return -1; }
+
+  function parseCsv(text){
+    var rows = [], row = [], cell = '', q = false;
+    for(var i=0;i<text.length;i++){
+      var ch = text[i];
+      if(q){
+        if(ch === '"' && text[i+1] === '"'){ cell += '"'; i++; }
+        else if(ch === '"'){ q = false; }
+        else { cell += ch; }
+      } else if(ch === '"'){ q = true; }
+      else if(ch === ','){ row.push(cell); cell = ''; }
+      else if(ch === '\n'){ row.push(cell); rows.push(row); row = []; cell = ''; }
+      else if(ch !== '\r'){ cell += ch; }
+    }
+    if(cell || row.length){ row.push(cell); rows.push(row); }
+    return rows;
+  }
+
+  // Catégorie tapée dans le tableau → rubrique du site (mots-clés, pour tolérer les fautes de frappe).
+  function catFromLabel(label){
+    var s = norm(label || '');
+    if(/grill|brais/.test(s)){ return 'grillades'; }
+    if(/couscous|vermicel|thiere/.test(s)){ return 'couscous'; }
+    if(/riz|tiebou|thieb|tiep|mbaxal/.test(s)){ return 'riz'; }
+    return 'sauces';
+  }
+
+  function loadToday(){
+    if(!SHEET_CSV_URL){ return; }
+    var url = SHEET_CSV_URL + (SHEET_CSV_URL.indexOf('?') === -1 ? '?' : '&') + 't=' + Date.now();
+    fetch(url, { cache:'no-store' })
+      .then(function(r){ if(!r.ok){ throw new Error(r.status); } return r.text(); })
+      .then(function(text){
+        var all = parseCsv(text);
+        var pc = (all[0] || []).map(norm).indexOf('promo du jour');
+        PROMO = pc !== -1 && all[1] ? String(all[1][pc] || '').trim().slice(0, 120) : '';
+        var rows = all.slice(1).filter(function(r){ return String(r[0] || '').trim(); });
+        var carte = rows.map(function(r){
+          var price = Math.round(Number(String(r[2] || '').replace(/[^\d]/g, '')));
+          var photo = String(r[3] || '').trim().toLowerCase();
+          return {
+            name: String(r[0]).trim().slice(0, 80),
+            cat: catFromLabel(r[1]),
+            price: price > 0 ? price : 0,
+            img: /^p\d{2,3}$/.test(photo) ? 'photos/' + photo + '.jpg' : ''
+          };
+        });
+        if(carte.length){
+          CATALOG = carte;
+          Object.keys(cart).forEach(function(n){ if(indexOfName(n) === -1){ delete cart[n]; } });
+        }
+        TODAY = rows
+          .filter(function(r){ return /^(true|vrai|oui|x|1)$/i.test(String(r[4] || '').trim()); })
+          .map(function(r){ return r[0]; });
+        renderMenu();
+        updateLinks();
+        watchTabs();
+      })
+      .catch(function(){ /* tableau indisponible : la carte complète reste affichée */ });
+  }
+
+  function actionHtml(i){
+    var q = cart[CATALOG[i].name] || 0;
+    if(q === 0){
+      return '<button type="button" class="add-btn" data-act="add" data-i="'+i+'">Ajouter</button>';
+    }
+    return '<div class="stepper">' +
+      '<button type="button" data-act="dec" data-i="'+i+'" aria-label="Retirer un">−</button>' +
+      '<span>'+q+'</span>' +
+      '<button type="button" data-act="inc" data-i="'+i+'" aria-label="Ajouter un">+</button>' +
+    '</div>';
+  }
+
+  function cardHtml(i, promo){
+    var d = CATALOG[i];
+    var tag = promo ? '<span class="promo-tag">Spécial promo</span>' : '';
+    var photo = d.img
+      ? '<div class="card-photo"><img class="card-img" src="'+mini(d.img)+'" alt="'+d.name+'" loading="lazy" decoding="async" width="480" height="360">'+tag+'</div>'
+      : '<div class="card-photo empty"><img src="logo-empire-faby.png" alt="">'+tag+'</div>';
+    return '<article class="card" data-i="'+i+'">' + photo +
+      '<div class="card-body">' +
+        '<h3 class="card-name">'+d.name+'</h3>' +
+        '<p class="card-price">'+fcfa(d.price)+'</p>' +
+        '<div class="card-action" data-i="'+i+'">'+actionHtml(i)+'</div>' +
+      '</div>' +
+    '</article>';
+  }
+
+  function renderMenu(){
+    var todayIdx = TODAY.map(indexOfName).filter(function(i){ return i !== -1; });
+    document.getElementById('cat-jour').hidden = todayIdx.length === 0;
+    document.getElementById('todayDate').textContent =
+      new Intl.DateTimeFormat('fr-FR', { weekday:'long', day:'numeric', month:'long' }).format(new Date());
+    document.getElementById('todayList').innerHTML = todayIdx.map(function(i){ return cardHtml(i, !!PROMO); }).join('');
+    var pb = document.getElementById('promoBanner');
+    pb.hidden = !PROMO;
+    pb.innerHTML = PROMO ? '<b>Spécial promo</b><span>🎁 ' + PROMO.replace(/[<>&]/g, '') + '</span>' : '';
+    document.getElementById('todayIco').textContent = document.body.classList.contains('noel') ? '🎄' : '🍲';
+
+    document.getElementById('catalogSections').innerHTML = CATEGORIES.map(function(c){
+      var cards = CATALOG.map(function(d,i){ return d.cat === c.id ? cardHtml(i) : ''; }).join('');
+      return cards ? '<div class="cat-section" id="cat-'+c.id+'"><h3 class="cat-title">'+c.label+'</h3><p class="swipe-hint">Faites glisser pour voir tous les plats →</p><div class="grid">'+cards+'</div></div>' : '';
+    }).join('');
+
+    document.getElementById('catTabs').innerHTML =
+      (todayIdx.length ? '<a href="#cat-jour">Du jour</a>' : '') +
+      CATEGORIES.map(function(c){ return '<a href="#cat-'+c.id+'">'+c.label+'</a>'; }).join('') +
+      '<a href="#plateaux">Plateaux salés</a>' +
+      '<a class="tab-extra" href="#galerie">Galerie</a><a class="tab-extra" href="#contact">Contact</a>';
+  }
+
+  function refreshCards(){
+    document.querySelectorAll('.card-action').forEach(function(el){
+      el.innerHTML = actionHtml(Number(el.dataset.i));
+    });
+    document.querySelectorAll('.card').forEach(function(el){
+      el.classList.toggle('in-cart', (cart[CATALOG[Number(el.dataset.i)].name] || 0) > 0);
+    });
+  }
+
+  function waUrl(msg){ return "https://wa.me/" + PHONE + "?text=" + encodeURIComponent(msg); }
+
+  document.getElementById('tipsList').innerHTML = TIPS.map(function(t,i){
+    return '<div class="tip"><span class="tip-ico">'+(i+1)+'</span><div><b>'+t.title+'</b><p>'+t.text+'</p></div></div>';
+  }).join('');
+
+  document.getElementById('coursesList').innerHTML = COURSES.map(function(c){
+    var msg = "Bonjour Faby, je suis intéressé(e) par le cours « " + c.title + " » (" + c.price + "). Quelles sont les prochaines dates ?";
+    return '<article class="course">' +
+      '<div class="course-photo" style="background-image:url(\''+mini(c.img)+'\')">'+(c.badge?'<span class="course-badge">'+c.badge+'</span>':'')+'</div>' +
+      '<div class="course-body">' +
+        '<h3>'+c.title+'</h3>' +
+        '<p>'+c.text+'</p>' +
+        '<div class="course-meta"><span>'+c.format+'</span><span>'+c.duration+'</span></div>' +
+        '<div class="course-foot"><span class="course-price">'+c.price+'</span>' +
+          '<a class="btn btn-primary" href="'+waUrl(msg)+'" target="_blank" rel="noopener">Réserver</a></div>' +
+      '</div>' +
+    '</article>';
+  }).join('');
+
+  // Description de chaque photo de la galerie : le nom du plat quand la photo est sur la carte.
+  // et sa rubrique (catégorie du plat, plateaux salés, ou « Autres » pour le reste).
+  var photoNames = {}, photoCats = {};
+  CATALOG.forEach(function(d){ if(d.img && !photoNames[d.img]){ photoNames[d.img] = d.name; photoCats[d.img] = d.cat; } });
+  PLATEAUX.forEach(function(p){ if(p.img && !photoCats[p.img]){ photoNames[p.img] = p.title; photoCats[p.img] = 'plateaux'; } });
+
+  var galleryItems = GALLERY.filter(function(f){ return !/\.mp4$/.test(f); }).map(function(f){
+    var src = 'photos/' + f;
+    return { src:src, cat:photoCats[src] || 'autres', alt: photoNames[src] ? photoNames[src] + ' — Empire Faby Traiteur' : 'Plat préparé par Empire Faby Traiteur' };
+  });
+  var galleryCats = CATEGORIES.concat([{ id:'plateaux', label:'Plateaux salés' }, { id:'autres', label:'Autres' }])
+    .filter(function(c){ return galleryItems.some(function(it){ return it.cat === c.id; }); });
+
+  function renderGallery(cat){
+    document.getElementById('galleryGrid').innerHTML = galleryItems
+      .filter(function(it){ return cat === 'tout' || it.cat === cat; })
+      .map(function(it){ return '<img src="'+mini(it.src)+'" alt="'+it.alt+'" loading="lazy" decoding="async">'; }).join('');
+    document.querySelectorAll('#galleryFilters button').forEach(function(b){
+      var on = b.dataset.cat === cat; b.classList.toggle('active', on); b.setAttribute('aria-pressed', on);
+    });
+    document.getElementById('galleryGrid').scrollLeft = 0;
+  }
+  document.getElementById('galleryFilters').innerHTML =
+    '<button type="button" data-cat="tout">Tout</button>' +
+    galleryCats.map(function(c){ return '<button type="button" data-cat="'+c.id+'">'+c.label+'</button>'; }).join('');
+  document.getElementById('galleryFilters').addEventListener('click', function(e){
+    var b = e.target.closest('button[data-cat]'); if(b){ renderGallery(b.dataset.cat); }
+  });
+  renderGallery('tout');
+
+  var cartBar = document.getElementById('cartBar');
+  var waLinks = ['headerWa','heroWa','contactWa','mapWa','cartWa'].map(function(id){ return document.getElementById(id); });
+
+  function summary(){
+    var lines = [], count = 0, total = 0;
+    CATALOG.forEach(function(d){
+      var q = cart[d.name] || 0;
+      if(q > 0){
+        lines.push("- " + q + " × " + d.name + " (" + fcfa(q * d.price) + ")");
+        count += q;
+        total += q * d.price;
+      }
+    });
+    return { lines:lines, count:count, total:total };
+  }
+
+  function updateLinks(){
+    var s = summary();
+    var msg = s.count === 0
+      ? "Bonjour Empire Faby Traiteur, je voudrais passer une commande."
+      : "Bonjour Empire Faby Traiteur, je voudrais commander :\n" + s.lines.join("\n") +
+        "\n\nTotal estimé : " + fcfa(s.total) + " (hors livraison)" +
+        "\n\nAdresse de livraison : ";
+    var url = "https://wa.me/" + PHONE + "?text=" + encodeURIComponent(msg);
+    waLinks.forEach(function(a){ if(a){ a.href = url; } });
+    document.getElementById('cartTotal').textContent = fcfa(s.total);
+    document.getElementById('cartCount').textContent = s.count + (s.count > 1 ? " plats" : " plat") + " · livraison dès 1 000 F";
+    cartBar.hidden = s.count === 0;
+  }
+
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-act]');
+    if(!btn){ return; }
+    var name = CATALOG[Number(btn.dataset.i)].name;
+    var q = cart[name] || 0;
+    if(btn.dataset.act === 'add' || btn.dataset.act === 'inc'){ q = Math.min(q + 1, 99); }
+    else { q = q - 1; }
+    if(q > 0){ cart[name] = q; } else { delete cart[name]; }
+    refreshCards();
+    updateLinks();
+  });
+
+  // Onglet actif selon la section visible.
+  function watchTabs(){
+    if(!('IntersectionObserver' in window)){ return; }
+    var tabs = document.querySelectorAll('#catTabs a');
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          tabs.forEach(function(t){ t.classList.toggle('active', t.getAttribute('href') === '#' + en.target.id); });
+        }
+      });
+    }, { rootMargin:'-140px 0px -60% 0px' });
+    document.querySelectorAll('.cat-section').forEach(function(s){ obs.observe(s); });
+  }
+
+  if(!SHOW_COURSES){
+    document.getElementById('astuces').hidden = true;
+    document.querySelector('nav a[href="#astuces"]').hidden = true;
+  }
+
+  // Citation du jour : change chaque jour, la même pour tous les visiteurs.
+  (function(){
+    var now = new Date();
+    var day = Math.floor((now - new Date(now.getFullYear(), 0, 0)) / 86400000);
+    var q = QUOTES[day % QUOTES.length];
+    document.getElementById('quoteText').textContent = q.text;
+    document.getElementById('quoteSource').textContent = '— ' + q.source;
+  })();
+
+  // Plateaux salés.
+  document.getElementById('plateauxList').innerHTML = PLATEAUX.map(function(p){
+    var msg = "Bonjour Faby, je voudrais commander un « " + p.title + " ».\nNombre de personnes : \nDate et heure : \nAdresse de livraison : ";
+    var photo = p.img
+      ? '<div class="course-photo" style="background-image:url(\''+mini(p.img)+'\')"></div>'
+      : '<div class="course-photo" style="background:var(--bg-2) url(\'logo-empire-faby.png\') center/30% no-repeat"></div>';
+    return '<article class="course">' + photo +
+      '<div class="course-body">' +
+        '<h3>'+p.title+'</h3>' +
+        '<p>'+p.text+'</p>' +
+        '<div class="course-foot"><span class="course-price">Sur devis</span>' +
+          '<a class="btn btn-primary" href="'+waUrl(msg)+'" target="_blank" rel="noopener">Commander</a></div>' +
+      '</div>' +
+    '</article>';
+  }).join('');
+
+  // Photo de Faby et lien Facebook, quand ils sont renseignés.
+  if(FABY_PHOTO){
+    document.getElementById('fabyPhoto').src = FABY_PHOTO;
+    document.getElementById('fabyBadge').hidden = false;
+  }
+  // Rubrique Paiement : visible dès qu'au moins un QR code est renseigné.
+  [[PAY_WAVE, 'payWave'], [PAY_OM, 'payOm']].forEach(function(p){
+    if(!p[0].qr){ return; }
+    document.getElementById(p[1] + 'Img').src = p[0].qr;
+    document.getElementById(p[1] + 'Num').textContent = p[0].number;
+    document.getElementById(p[1]).hidden = false;
+    document.getElementById('paiement').hidden = false;
+  });
+
+  if(FACEBOOK_URL){
+    document.querySelectorAll('.fb-link').forEach(function(a){ a.href = FACEBOOK_URL; a.hidden = false; });
+  }
+
+  // Vidéo pub : dans la bannière sur ordinateur, dans une bulle en bas de l'écran sur téléphone.
+  (function(){
+    var mobile = window.matchMedia('(max-width:820px)').matches;
+    var bubble = document.getElementById('videoBubble');
+    var backdrop = document.getElementById('videoBackdrop');
+    if(!mobile){
+      document.getElementById('heroVideo').src = 'video/pub-vertical.mp4';
+      return;
+    }
+    var hidden = false;
+    try { hidden = sessionStorage.getItem('faby-video-hidden') === '1'; } catch(e){}
+    if(hidden){ return; }
+    document.getElementById('bubbleVideo').src = 'video/pub-vertical.mp4';
+    bubble.hidden = false;
+    function toggle(big){
+      bubble.classList.toggle('big', big);
+      backdrop.hidden = !big;
+    }
+    bubble.addEventListener('click', function(e){
+      if(e.target.id === 'bubbleClose'){ return; }
+      toggle(!bubble.classList.contains('big'));
+    });
+    backdrop.addEventListener('click', function(){ toggle(false); });
+    document.getElementById('bubbleClose').addEventListener('click', function(e){
+      e.stopPropagation();
+      if(bubble.classList.contains('big')){ toggle(false); return; }
+      bubble.hidden = true;
+      try { sessionStorage.setItem('faby-video-hidden', '1'); } catch(err){}
+    });
+  })();
+
+  renderMenu();
+  updateLinks();
+  watchTabs();
+  loadToday();
+  document.getElementById('year').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
