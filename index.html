@@ -663,6 +663,8 @@
   var TODAY = [];
   // Promo du jour : 1re cellule sous l'en-tête « Promo du jour » du tableau (vide = pas de promo).
   var PROMO = "";
+  // Prix minimum des plats concernés par la promo (cellule sous le texte, ex. 4000 ; vide = tous les plats).
+  var PROMO_MIN = 0;
   // En décembre : ambiance de Noël.
   if(new Date().getMonth() === 11){ document.body.classList.add('noel'); }
 
@@ -773,6 +775,7 @@
         var all = parseCsv(text);
         var pc = (all[0] || []).map(norm).indexOf('promo du jour');
         PROMO = pc !== -1 && all[1] ? String(all[1][pc] || '').trim().slice(0, 120) : '';
+        PROMO_MIN = pc !== -1 && all[2] ? (Number(String(all[2][pc] || '').replace(/[^\d]/g, '')) || 0) : 0;
         var rows = all.slice(1).filter(function(r){ return String(r[0] || '').trim(); });
         var carte = rows.map(function(r){
           var price = Math.round(Number(String(r[2] || '').replace(/[^\d]/g, '')));
@@ -830,7 +833,7 @@
     document.getElementById('cat-jour').hidden = todayIdx.length === 0;
     document.getElementById('todayDate').textContent =
       new Intl.DateTimeFormat('fr-FR', { weekday:'long', day:'numeric', month:'long' }).format(new Date());
-    document.getElementById('todayList').innerHTML = todayIdx.map(function(i){ return cardHtml(i, !!PROMO); }).join('');
+    document.getElementById('todayList').innerHTML = todayIdx.map(function(i){ return cardHtml(i, !!PROMO && CATALOG[i].price >= PROMO_MIN); }).join('');
     var pb = document.getElementById('promoBanner');
     pb.hidden = !PROMO;
     pb.innerHTML = PROMO ? '<b>Spécial promo</b><span>🎁 ' + PROMO.replace(/[<>&]/g, '') + '</span>' : '';
