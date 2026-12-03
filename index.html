@@ -187,7 +187,8 @@
   /* Décembre : ambiance de Noël (fond des plats du jour, bonnet sur le logo). */
   .brand-logo-wrap{position:relative;flex-shrink:0;display:block;}
   .brand-hat{display:none;}
-  body.noel .brand-hat{display:block;position:absolute;left:-2px;top:-9px;width:36px;transform:rotate(-24deg);pointer-events:none;}
+  body.noel .brand-logo{display:none;}
+  body.noel .brand-hat{display:block;width:56px;height:56px;margin:-6px -4px -2px -4px;}
   body.noel .today-block{background:linear-gradient(rgba(10,10,11,0.5),rgba(10,10,11,0.5)),url("noel-fond.jpg") center/cover;border-color:#D9A441;}
   body.noel .today-block .cat-title{color:#fff;}
   body.noel .today-block .cat-title::after{background:rgba(255,255,255,0.35);}
@@ -347,7 +348,7 @@
     <a class="brand" href="#">
       <span class="brand-logo-wrap">
         <img class="brand-logo" src="logo-empire-faby.png" alt="Logo Empire Faby Traiteur" width="48" height="48">
-        <img class="brand-hat" src="bonnet-noel.png" alt="" width="44" height="45">
+        <img class="brand-hat" src="logo-noel.png" alt="Logo Empire Faby Traiteur" width="56" height="56">
       </span>
       <span class="brand-text">Empire Faby<small>Traiteur · Livraison à Dakar</small></span>
     </a>
@@ -622,6 +623,10 @@
     { name:"Poulet braisé, riz cantonais",  cat:"grillades", price:4000, img:"photos/p62.jpg" },
     { name:"Tagliatelles poulet",           cat:"sauces",    price:4000, img:"photos/p65.jpg" },
     { name:"Tagliatelles fruits de mer",    cat:"sauces",    price:4500, img:"photos/p64.jpg" },
+    { name:"C'est très bon daurade",        cat:"sauces",    price:3500, img:"photos/p50.jpg" },
+    { name:"Yassa lak dieune",              cat:"sauces",    price:3000, img:"photos/p67.jpg" },
+    { name:"Firire daurade, salade & frites", cat:"grillades", price:3500, img:"photos/p66.jpg" },
+    { name:"Poutine poulet gambas",         cat:"sauces",    price:5000, img:"photos/p68.jpg" },
     { name:"Mborokhe viande",               cat:"sauces",    price:3000, img:"photos/p27.jpg" },
     { name:"Domoda boulettes daurade",      cat:"sauces",    price:3000, img:"photos/p11.jpg" },
     { name:"Paella Baol",                   cat:"sauces",    price:3000, img:"photos/p12.jpg" },
@@ -632,7 +637,7 @@
     { name:"Thiéré tamkharit",              cat:"couscous",  price:3000, img:"photos/p21.jpg" },
     { name:"Tiébou yapp royal",             cat:"riz",       price:3000, img:"photos/p58.jpg" },
     { name:"Ngourbane viande",              cat:"sauces",    price:3000, img:"photos/p45.jpg" },
-    { name:"Mbaxal seud fruits de mer",     cat:"riz",       price:3500, img:"photos/p39.jpg" },
+    { name:"Mbaxal seud fruits de mer",     cat:"riz",       price:3000, img:"photos/p39.jpg" },
     { name:"Yassa veau fiesta",             cat:"sauces",    price:3500, img:"photos/p46.jpg" },
     { name:"Vermicelle guinar",             cat:"couscous",  price:3000, img:"photos/p09.jpg" },
     { name:"Couscous ou vermicelles",       cat:"couscous",  price:3000, img:"" },
